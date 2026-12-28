@@ -3,8 +3,7 @@
 Arbeitszeit dokumentieren: einchecken, auschecken, Stand sehen. Als Web-App für iPhone und Android ohne Konto, oder als Widget in der Claude-App.
 
 - `docs/`: die Web-App, unabhängig von Claude
-- `widget.js`, `widget.json`: das Widget
-- `vorlage/`: die neutrale Version zum Weitergeben
+- `vorlage/`: das Widget für die Claude-App
 
 ## Web-App (iPhone und Android, ohne Konto)
 
