@@ -1,9 +1,21 @@
 # Zeitkonto
 
-Ein minimalistisches Widget für den Android-Startbildschirm (Claude-App): einchecken, auschecken, Stand sehen.
+Arbeitszeit dokumentieren: einchecken, auschecken, Stand sehen. Als Web-App für iPhone und Android ohne Konto, oder als Widget in der Claude-App.
 
+- `docs/`: die Web-App, unabhängig von Claude
 - `widget.js`, `widget.json`: das Widget
 - `vorlage/`: die neutrale Version zum Weitergeben
+
+## Web-App (iPhone und Android, ohne Konto)
+
+Im Browser öffnen und auf den Startbildschirm legen:
+
+- **iPhone:** in Safari „Teilen“, dann „Zum Home-Bildschirm“. Erst danach eintragen, denn Safari und die App speichern getrennt.
+- **Android:** im Menü von Chrome „Zum Startbildschirm hinzufügen“. Langes Tippen auf das Symbol bietet Einchecken und Auschecken direkt an.
+
+Alle Zeiten bleiben im Browser auf dem Gerät. Beim Löschen der Browserdaten sind sie weg; in den Einstellungen gibt es eine Sicherung. Die Monatstabelle ist eine CSV-Datei, die Excel öffnet.
+
+# Widget für die Claude-App (Android)
 
 Im Code stehen keine Stempelzeiten. Sie liegen nur auf dem Handy der Person, die das Widget nutzt.
 

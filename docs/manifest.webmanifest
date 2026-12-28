@@ -1,0 +1,13 @@
+{
+  "name": "Zeitkonto", "short_name": "Zeitkonto", "lang": "de", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#E9E2DD", "theme_color": "#E9E2DD", "description": "Arbeitszeit dokumentieren, ohne Konto",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Einchecken", "url": "./?aktion=ein", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Auschecken", "url": "./?aktion=aus", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,6 +1,8 @@
 # Vom Prüfprogramm erzeugt
-*.svg
-index.html
+/*.svg
+/vorlage/*.svg
+/index.html
+/vorlage/index.html
 preview.json
 review.json
 look.json
