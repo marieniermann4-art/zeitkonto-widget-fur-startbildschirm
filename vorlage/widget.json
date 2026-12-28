@@ -2,7 +2,7 @@
   "harness": "2.8",
   "platform": "android",
   "name": "Zeitkonto Vorlage",
-  "prompt": "Vorlage zum Weitergeben, ohne persönliche Daten: Arbeitszeit mit einem Eincheck- und einem Auscheck-Knopf dokumentieren, auch mehrmals am Tag, und den Stand des Zeitkontos sehen. Arbeitszeit, Übertrag, Feiertage und Hintergrundbild stellt jede Person selbst ein. Vergessene Zeiten und Abbau nachtragen. Monatlicher Export über Google Sheets. Minimalistisch, gedeckte Farben, mit einem Gemälde im Hintergrund.",
+  "prompt": "Vorlage zum Weitergeben, ohne persönliche Daten: Arbeitszeit mit einem Eincheck- und einem Auscheck-Knopf dokumentieren, auch mehrmals am Tag, und den Stand des Zeitkontos sehen. Arbeitszeit, Übertrag, Feiertage und Hintergrundbild stellt jede Person selbst ein. Vergessene Zeiten und Abbau nachtragen. Monatlicher Export über Google Sheets. Minimalistisch, gedeckte Farben, mit einem Gemälde im Hintergrund. Zur Auswahl auch gemeinfreie Gemälde von Malerinnen aus dem Metropolitan Museum of Art.",
   "look": {
     "level": 3,
     "style": "Drei Frauen",

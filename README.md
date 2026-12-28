@@ -9,8 +9,18 @@ Im Code stehen keine Stempelzeiten. Sie liegen nur auf dem Handy der Person, die
 
 ## Voraussetzungen
 
-- Android 12 oder neuer und die neueste Claude-App mit Claude-Konto
+- Android 12 oder neuer und die neueste Claude-App
+- Claude-Abo (Pro, Max oder Ultra); die Widget-Funktion ist in der Beta-Phase
 - Google Drive in Claude verbunden (für den monatlichen Export)
+
+## Installieren
+
+Fertige Widgets lassen sich in Claude derzeit nicht direkt teilen. Jede Person lässt sich aus den Dateien ihr eigenes erstellen:
+
+1. `widget.js` und `widget.json` aus dem Ordner [`vorlage`](vorlage) herunterladen.
+2. In der Claude-App auf Android einen neuen Chat öffnen und beide Dateien anhängen.
+3. Schreiben: „Erstelle daraus mein Android-Widget. Übernimm den Code unverändert.“
+4. Wenn „Erlauben“ erscheint, antippen (nötig für Google Drive), dann „Zum Startbildschirm hinzufügen“.
 
 ## Einrichten
 
@@ -22,7 +32,7 @@ Widget auf dem Startbildschirm gedrückt halten und „Einstellungen“ oder den
 | Übertrag (Stunden) | Bisheriger Stand, auch negativ, z. B. 12,5 oder -4 |
 | Feiertage | Bundesland |
 | 24. und 31.12. frei | An beiden Tagen gibt es kein Soll |
-| Hintergrundbild | Drei Frauen, Blätter, Hügel oder ohne Bild |
+| Hintergrundbild | Eigene Zeichnungen, ohne Bild oder (in der Vorlage) eines von fünf Gemälden |
 
 ## Benutzen
 
@@ -33,3 +43,13 @@ Widget auf dem Startbildschirm gedrückt halten und „Einstellungen“ oder den
 - **Export:** im großen Format auf „Exportieren“ tippen. Das legt eine Google-Tabelle für den Monat in Google Drive an, die sich als Excel herunterladen lässt.
 
 Gespeicherte Zeiten können verloren gehen, etwa beim Abmelden oder beim Wechsel des Handys. Der monatliche Export ist die Sicherung.
+
+## Gemälde in der Vorlage
+
+Gemeinfreie Werke aus dem Metropolitan Museum of Art (Open Access, CC0), verkleinert und zugeschnitten:
+
+- Marie Denise Villers, *Marie Joséphine Charlotte du Val d'Ognes*, 1801 („Die Zeichnerin“)
+- Adélaïde Labille-Guiard, *Self-Portrait with Two Pupils*, 1785 („Die Malerin“)
+- Berthe Morisot, *The Pink Dress*, um 1870 („Das rosa Kleid“)
+- Berthe Morisot, *Young Woman Knitting*, um 1883 („Im Garten“)
+- Élisabeth Louise Vigée Le Brun, *Julie Le Brun Looking in a Mirror*, 1787 („Der Spiegel“)
