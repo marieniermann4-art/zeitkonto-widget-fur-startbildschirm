@@ -1,0 +1,40 @@
+{
+  "harness": "2.8",
+  "platform": "android",
+  "name": "Zeitkonto Vorlage",
+  "prompt": "Vorlage zum Weitergeben, ohne persönliche Daten: Arbeitszeit mit einem Eincheck- und einem Auscheck-Knopf dokumentieren, auch mehrmals am Tag, und den Stand des Zeitkontos sehen. Arbeitszeit, Übertrag, Feiertage und Hintergrundbild stellt jede Person selbst ein. Vergessene Zeiten und Abbau nachtragen. Monatlicher Export über Google Sheets. Minimalistisch, gedeckte Farben, mit einem Gemälde im Hintergrund.",
+  "look": {
+    "level": 3,
+    "style": "Drei Frauen",
+    "manner": true,
+    "idea": "How many overtime hours I have in total",
+    "hero": "The overtime balance in hours and minutes",
+    "archetype": "picture",
+    "palette": "muted warm grey ground, dusty rose, sage and brown figures, dark brown ink; deep brown in dark mode",
+    "type": "default, hero 34 Bold, words 15 and 13"
+  },
+  "hosts": [],
+  "connector": {
+    "name": "Google Drive",
+    "tools": [
+      "create_file"
+    ]
+  },
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": "second"
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "input": {
+    "action": "addTime",
+    "hint": "z. B. 28.12. 8:00-14:00",
+    "sample": "gestern 8:00-14:00"
+  }
+}
