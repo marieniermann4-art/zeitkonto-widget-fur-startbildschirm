@@ -1,0 +1,13 @@
+# Vom Prüfprogramm erzeugt
+*.svg
+/index.html
+/preview.json
+/review.json
+/look.json
+/start.js
+/replies.json
+/kept/
+/.new
+/.rounds.json
+# Nie speichern
+.env*
